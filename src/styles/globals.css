@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #07090f;
+  --color-surface: #0c0f1a;
+  --color-surface-2: #131829;
+  --color-border: #1a2035;
+  --color-border-strong: #253050;
+  --color-accent: #e8a020;
+  --color-accent-dim: rgba(232, 160, 32, 0.08);
+  --color-accent-hover: rgba(232, 160, 32, 0.15);
+  --color-text-primary: #dde3f0;
+  --color-text-secondary: #8892a4;
+  --color-text-muted: #4a5568;
+  --color-user-bubble: #10131e;
+  --color-bot-bubble: #07090f;
+  --color-success: #2dd4a0;
+  --color-error: #e05a5a;
+  --color-modal-overlay: rgba(4, 6, 12, 0.85);
+
+  background-color: var(--color-bg);
+  background-image: radial-gradient(circle at 50% -20%, var(--color-surface-2) 0%, transparent 60%);
+  background-attachment: fixed;
+  color: var(--color-text-primary);
+}
+
+@layer utilities {
+  .prose-invert strong {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+  .prose-invert p {
+    margin-top: 1.25em;
+    margin-bottom: 1.25em;
+    line-height: 1.75;
+  }
+  .prose-invert ul {
+    margin-top: 1.25em;
+    margin-bottom: 1.25em;
+  }
+  .prose-invert li {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+  }
+}
+
+@keyframes rocketLaunch {
+  0% { transform: translateY(0) translateX(-50%); }
+  25% { transform: translateY(-30vh) translateX(calc(-50% - 10px)) rotate(-5deg); }
+  50% { transform: translateY(-60vh) translateX(calc(-50% + 15px)) rotate(5deg); }
+  75% { transform: translateY(-90vh) translateX(calc(-50% - 5px)) rotate(-2deg); }
+  100% { transform: translateY(-115vh) translateX(-50%); }
+}
+
+@keyframes telemetryPulse {
+  0% { transform: scale(1); opacity: 0.4; }
+  50% { transform: scale(1.5); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.4; }
+}
+
+@keyframes messageEntry {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes modalEntry {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes toastSlideIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes toastFadeOut {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(8px); }
+}

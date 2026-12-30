@@ -42,7 +42,7 @@ The application is engineered with a "mission control" philosophy, utilizing rea
 
 1. Clone the repository:
    ```bash
-   https://github.com/RituGupta23/AntarikshaAI.git
+   https://github.com/Umangi-webdev/AntarikshaAI.git
    cd AntarikshaAI
    ```
 
